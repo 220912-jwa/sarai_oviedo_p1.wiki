@@ -16,7 +16,7 @@ Welcome to the Sarai Oviedo P1 Daily Status Reports.
 * [Status 16 October 2022](https://github.com/220912-jwa/sarai_oviedo_p1/wiki/Status-17-October-2022)
 * [Status 17 October 2022](https://github.com/220912-jwa/sarai_oviedo_p1/wiki/Status-17-October-2022)
 * [Status 18 October 2022](https://github.com/220912-jwa/sarai_oviedo_p1/wiki/Status-18-October-2022)
-* Status 19 October 2022
+* [Status 19 October 2022](https://github.com/220912-jwa/sarai_oviedo_p1/wiki/Status-19-October-2022)
 
 
 
